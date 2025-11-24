@@ -1,0 +1,5 @@
+insert into ACHIEVEMENT (ACHIEVEMENT_ID, ACHIEVEMENT_DESCRIPTION, ACHIEVEMENT_ACCOMPLISH_DATE_TIME) values (1, 'Proin eu mi.', '2025-04-12 02:43:57');
+insert into ACHIEVEMENT (ACHIEVEMENT_ID, ACHIEVEMENT_DESCRIPTION, ACHIEVEMENT_ACCOMPLISH_DATE_TIME) values (2, 'Maecenas tristique, est et tempus semper, est quam pharetra magna, ac consequat metus sapien ut nunc.', '2024-08-19 23:53:08');
+insert into ACHIEVEMENT (ACHIEVEMENT_ID, ACHIEVEMENT_DESCRIPTION, ACHIEVEMENT_ACCOMPLISH_DATE_TIME) values (3, 'Maecenas leo odio, condimentum id, luctus nec, molestie sed, justo. Pellentesque viverra pede ac diam.', '2024-11-15 10:50:04');
+insert into ACHIEVEMENT (ACHIEVEMENT_ID, ACHIEVEMENT_DESCRIPTION, ACHIEVEMENT_ACCOMPLISH_DATE_TIME) values (4, 'Duis aliquam convallis nunc. Proin at turpis a pede posuere nonummy.', '2025-05-28 17:59:23');
+insert into ACHIEVEMENT (ACHIEVEMENT_ID, ACHIEVEMENT_DESCRIPTION, ACHIEVEMENT_ACCOMPLISH_DATE_TIME) values (5, 'Pellentesque eget nunc.', '2025-02-08 19:53:07');

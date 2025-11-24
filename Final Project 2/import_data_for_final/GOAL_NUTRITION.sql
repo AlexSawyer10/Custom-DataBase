@@ -1,0 +1,5 @@
+insert into GOAL_NUTRITION (GOAL_ID, NUTRITION_PLAN_ID) values (3, 5);
+insert into GOAL_NUTRITION (GOAL_ID, NUTRITION_PLAN_ID) values (1, 5);
+insert into GOAL_NUTRITION (GOAL_ID, NUTRITION_PLAN_ID) values (1, 5);
+insert into GOAL_NUTRITION (GOAL_ID, NUTRITION_PLAN_ID) values (3, 5);
+insert into GOAL_NUTRITION (GOAL_ID, NUTRITION_PLAN_ID) values (5, 5);

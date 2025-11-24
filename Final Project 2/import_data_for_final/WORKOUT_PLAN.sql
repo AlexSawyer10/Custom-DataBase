@@ -1,0 +1,5 @@
+insert into WORKOUT_PLAN (WORKOUT_PLAN_ID, WORKOUT_PLAN_DIFFICULTY_NAME, WORKOUT_PLAN_NAME, WORKOUT_PLAN_DESCRIPTION) values (1, 'beginner', 'BRADY PLAN', 'Duis mattis egestas metus.');
+insert into WORKOUT_PLAN (WORKOUT_PLAN_ID, WORKOUT_PLAN_DIFFICULTY_NAME, WORKOUT_PLAN_NAME, WORKOUT_PLAN_DESCRIPTION) values (2, 'intermediate', 'RUN FOREVER', 'In quis justo.');
+insert into WORKOUT_PLAN (WORKOUT_PLAN_ID, WORKOUT_PLAN_DIFFICULTY_NAME, WORKOUT_PLAN_NAME, WORKOUT_PLAN_DESCRIPTION) values (3, 'advanced', 'RONALDO PLAN', 'Aliquam erat volutpat.');
+insert into WORKOUT_PLAN (WORKOUT_PLAN_ID, WORKOUT_PLAN_DIFFICULTY_NAME, WORKOUT_PLAN_NAME, WORKOUT_PLAN_DESCRIPTION) values (4, 'beginner', 'MESSI PLAN', 'Donec ut dolor. Morbi vel lectus in quam fringilla rhoncus.');
+insert into WORKOUT_PLAN (WORKOUT_PLAN_ID, WORKOUT_PLAN_DIFFICULTY_NAME, WORKOUT_PLAN_NAME, WORKOUT_PLAN_DESCRIPTION) values (5, 'intermediate', 'ALEX PLAN', 'Vivamus vel nulla eget eros elementum pellentesque. Quisque porta volutpat erat.');

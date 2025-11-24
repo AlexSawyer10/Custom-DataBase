@@ -1,0 +1,5 @@
+insert into EQUIPMENT (EQUIPMENT_ID, EQUIPMENT_NAME, EQUIPMENT_TYPE, EQUIPMENT_DESCRIPTION) values (1, 'hammer curls', 'weight', 'Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vivamus vestibulum sagittis sapien.');
+insert into EQUIPMENT (EQUIPMENT_ID, EQUIPMENT_NAME, EQUIPMENT_TYPE, EQUIPMENT_DESCRIPTION) values (2, 'tedmill', 'weight', 'Sed ante.');
+insert into EQUIPMENT (EQUIPMENT_ID, EQUIPMENT_NAME, EQUIPMENT_TYPE, EQUIPMENT_DESCRIPTION) values (3, 'leg press', 'cardio', 'Cras in purus eu magna vulputate luctus. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.');
+insert into EQUIPMENT (EQUIPMENT_ID, EQUIPMENT_NAME, EQUIPMENT_TYPE, EQUIPMENT_DESCRIPTION) values (4, 'weighted ball', 'weight', 'Sed vel enim sit amet nunc viverra dapibus. Nulla suscipit ligula in lacus.');
+insert into EQUIPMENT (EQUIPMENT_ID, EQUIPMENT_NAME, EQUIPMENT_TYPE, EQUIPMENT_DESCRIPTION) values (5, 'barbell', 'weight', 'Nunc purus. Phasellus in felis.');

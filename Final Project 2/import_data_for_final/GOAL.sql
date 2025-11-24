@@ -1,0 +1,5 @@
+insert into GOAL (GOAL_ID, WORKOUT_PLAN_ID, GOAL_NAME, GOAL_DESCRIPTION, GOAL_START_DATE, GOAL_END_DATE) values (1, 1, 'HULK', 'In hac habitasse platea dictumst.', '2024-06-13', '2025-06-30');
+insert into GOAL (GOAL_ID, WORKOUT_PLAN_ID, GOAL_NAME, GOAL_DESCRIPTION, GOAL_START_DATE, GOAL_END_DATE) values (2, 2, 'MONSTER', 'Morbi porttitor lorem id ligula.', '2024-06-18', '2025-06-19');
+insert into GOAL (GOAL_ID, WORKOUT_PLAN_ID, GOAL_NAME, GOAL_DESCRIPTION, GOAL_START_DATE, GOAL_END_DATE) values (3, 3, 'TO THE MOON', 'Donec semper sapien a libero.', '2024-07-09', '2025-07-05');
+insert into GOAL (GOAL_ID, WORKOUT_PLAN_ID, GOAL_NAME, GOAL_DESCRIPTION, GOAL_START_DATE, GOAL_END_DATE) values (4, 4, 'GAIN SPEED', 'Vivamus vel nulla eget eros elementum pellentesque. Quisque porta volutpat erat.', '2024-07-10', '2025-06-12');
+insert into GOAL (GOAL_ID, WORKOUT_PLAN_ID, GOAL_NAME, GOAL_DESCRIPTION, GOAL_START_DATE, GOAL_END_DATE) values (5, 5, 'REACTION WARRIOR', 'Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Duis faucibus accumsan odio.', '2024-06-18', '2025-06-14');
